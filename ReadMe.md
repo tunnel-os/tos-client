@@ -51,4 +51,6 @@ TunnelOS 是基于网络协议的操作系统，核心提供**高效内网穿透
 * 工具箱：<https://www.tunnelos.cn/tool-box>
 * GitHub：<https://github.com/tunnel-os/tos-client>
 * 联系邮箱：tunnelos\@qq.com
+* 视频教程:
+  [](./images/video.jpg)
 
